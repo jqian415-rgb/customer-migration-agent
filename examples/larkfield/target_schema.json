@@ -1,0 +1,80 @@
+{
+  "platform": "Target marketing platform (generic schema for the trial)",
+  "notes": [
+    "email_subscribed is system-managed: the import sets it from the plan's suppression sources. It cannot be mapped directly.",
+    "Contacts are unique by lower-cased email.",
+    "Extra fields can be created as custom.<name>; they are text, 255 characters."
+  ],
+  "fields": {
+    "email": {
+      "type": "email",
+      "required": true
+    },
+    "first_name": {
+      "type": "text",
+      "max_len": 255
+    },
+    "last_name": {
+      "type": "text",
+      "max_len": 255
+    },
+    "company": {
+      "type": "text",
+      "max_len": 255
+    },
+    "job_title": {
+      "type": "text",
+      "max_len": 255
+    },
+    "country": {
+      "type": "country_iso2"
+    },
+    "industry": {
+      "type": "option",
+      "options": [
+        "Software",
+        "Retail",
+        "Healthcare",
+        "Finance",
+        "Manufacturing",
+        "Education"
+      ]
+    },
+    "annual_revenue": {
+      "type": "number"
+    },
+    "lead_score": {
+      "type": "integer"
+    },
+    "lifecycle_stage": {
+      "type": "option",
+      "options": [
+        "Subscriber",
+        "Lead",
+        "MQL",
+        "SQL",
+        "Customer"
+      ]
+    },
+    "trial_start": {
+      "type": "date"
+    },
+    "notes": {
+      "type": "text",
+      "max_len": 1000
+    },
+    "owner_email": {
+      "type": "email"
+    },
+    "crm_id": {
+      "type": "text",
+      "max_len": 64
+    },
+    "created_at": {
+      "type": "date"
+    },
+    "updated_at": {
+      "type": "date"
+    }
+  }
+}

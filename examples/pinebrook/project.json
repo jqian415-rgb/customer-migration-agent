@@ -1,0 +1,25 @@
+{
+  "customer": "Pinebrook Tools (fictional)",
+  "source_platform": "Marketo-style export",
+  "export_date": "2026-10-01",
+  "kickoff_date": "2026-10-06",
+  "target_go_live": "2026-11-10",
+  "blackout_windows": [],
+  "team": [
+    {
+      "name": "Iris Chen",
+      "role": "Marketing Manager",
+      "side": "customer"
+    },
+    {
+      "name": "Paul Reyes",
+      "role": "IT Manager (Salesforce, DNS)",
+      "side": "customer"
+    },
+    {
+      "name": "Morgan Lee",
+      "role": "Implementation lead",
+      "side": "vendor"
+    }
+  ]
+}

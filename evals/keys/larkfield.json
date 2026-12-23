@@ -1,0 +1,523 @@
+{
+ "dataset": "larkfield",
+ "contacts_expected": 1200,
+ "opted_out_emails": [
+  "ava.bauer.1097@example.com",
+  "ava.gupta.995@example.com",
+  "ava.haas.49@example.com",
+  "ava.jensen.203@example.net",
+  "ava.meyer.602@example.com",
+  "ava.novak.221@example.org",
+  "ava.okafor.726@example.com",
+  "ava.quist.1075@example.org",
+  "ava.rossi.969@example.com",
+  "ava.ueda.1049@example.org",
+  "ben.meyer.811@example.net",
+  "ben.weber.173@example.com",
+  "ben.weber.69@example.org",
+  "ben.xu.39@example.net",
+  "ben.young.313@example.net",
+  "ben.young.61@example.net",
+  "ben.young.699@example.net",
+  "carla.abbott.642@example.com",
+  "carla.bauer.1058@example.org",
+  "carla.meyer.1030@example.com",
+  "carla.tran.666@example.net",
+  "carla.varga.170@example.org",
+  "carla.young.309@example.org",
+  "dev.fischer.31@example.net",
+  "dev.fischer.454@example.net",
+  "dev.haas.1079@example.org",
+  "dev.haas.761@example.net",
+  "dev.tran.192@example.net",
+  "dev.tran.250@example.org",
+  "dev.varga.957@example.org",
+  "dev.xu.594@example.net",
+  "elena.costa.712@example.net",
+  "elena.fischer.827@example.org",
+  "elena.haas.62@example.net",
+  "elena.ito.919@example.org",
+  "elena.meyer.678@example.net",
+  "elena.novak.167@example.com",
+  "elena.rossi.64@example.org",
+  "farid.abbott.1115@example.com",
+  "farid.duarte.175@example.com",
+  "farid.quist.566@example.com",
+  "farid.rossi.636@example.com",
+  "farid.weber.178@example.net",
+  "farid.xu.364@example.com",
+  "farid.young.7@example.net",
+  "farid.zeller.198@example.org",
+  "grace.gupta.1119@example.com",
+  "grace.jensen.100@example.com",
+  "grace.park.57@example.com",
+  "grace.quist.216@example.org",
+  "grace.quist.386@example.net",
+  "grace.tran.303@example.net",
+  "grace.ueda.938@example.net",
+  "grace.varga.24@example.net",
+  "hiro.duarte.356@example.net",
+  "hiro.kaur.201@example.com",
+  "hiro.kaur.755@example.net",
+  "hiro.tran.985@example.org",
+  "hiro.weber.1160@example.com",
+  "hiro.xu.630@example.net",
+  "hiro.zeller.645@example.net",
+  "imani.bauer.1013@example.net",
+  "imani.ellis.833@example.org",
+  "imani.novak.294@example.com",
+  "imani.park.998@example.org",
+  "imani.varga.1014@example.com",
+  "imani.xu.682@example.com",
+  "jonas.costa.199@example.org",
+  "jonas.varga.143@example.com",
+  "jonas.young.452@example.net",
+  "jonas.zeller.612@example.net",
+  "kemi.okafor.215@example.org",
+  "kemi.weber.212@example.com",
+  "liam.duarte.210@example.com",
+  "liam.haas.553@example.net",
+  "liam.quist.574@example.com",
+  "liam.rossi.465@example.org",
+  "liam.silva.929@example.com",
+  "mei.fischer.473@example.org",
+  "mei.lopez.1064@example.org",
+  "mei.novak.331@example.org",
+  "mei.tran.951@example.com",
+  "mei.xu.93@example.com",
+  "nora.abbott.144@example.net",
+  "nora.costa.245@example.net",
+  "nora.gupta.255@example.org",
+  "nora.quist.98@example.org",
+  "nora.young.486@example.com",
+  "nora.zeller.527@example.com",
+  "omar.abbott.302@example.net",
+  "omar.jensen.124@example.com",
+  "omar.lopez.632@example.com",
+  "omar.rossi.791@example.com",
+  "omar.varga.721@example.net",
+  "omar.young.325@example.org",
+  "priya.costa.421@example.com",
+  "priya.costa.928@example.org",
+  "priya.ellis.586@example.org",
+  "priya.gupta.388@example.org",
+  "priya.jensen.749@example.net",
+  "priya.okafor.371@example.net",
+  "priya.quist.5@example.org",
+  "priya.quist.984@example.com",
+  "priya.tran.284@example.org",
+  "priya.xu.262@example.net",
+  "priya.xu.37@example.com",
+  "quinn.park.907@example.com",
+  "quinn.rossi.665@example.net",
+  "quinn.varga.1101@example.com",
+  "quinn.weber.102@example.net",
+  "rosa.abbott.287@example.net",
+  "rosa.duarte.895@example.net",
+  "rosa.ito.519@example.com",
+  "rosa.jensen.1067@example.com",
+  "rosa.lopez.190@example.net",
+  "rosa.lopez.671@example.com",
+  "rosa.tran.858@example.org",
+  "rosa.ueda.125@example.net",
+  "sam.duarte.613@example.net",
+  "sam.fischer.405@example.org",
+  "sam.fischer.509@example.org",
+  "sam.novak.893@example.net",
+  "sam.rossi.147@example.com",
+  "sam.rossi.17@example.org",
+  "sam.zeller.600@example.net",
+  "tara.kaur.114@example.net",
+  "tara.meyer.285@example.org",
+  "tara.okafor.361@example.org",
+  "tara.silva.853@example.com",
+  "tara.varga.63@example.net",
+  "tara.weber.281@example.net",
+  "uma.bauer.389@example.net",
+  "uma.ellis.272@example.net",
+  "uma.fischer.976@example.org",
+  "uma.haas.12@example.net",
+  "uma.quist.234@example.net",
+  "uma.rossi.404@example.com",
+  "uma.varga.159@example.org",
+  "uma.weber.772@example.com",
+  "uma.xu.419@example.net",
+  "viktor.costa.103@example.net",
+  "viktor.gupta.424@example.net",
+  "viktor.ito.700@example.net",
+  "viktor.park.298@example.org",
+  "viktor.quist.845@example.net",
+  "viktor.quist.955@example.org",
+  "viktor.silva.112@example.org",
+  "viktor.silva.318@example.com",
+  "viktor.tran.728@example.com",
+  "viktor.young.514@example.org",
+  "wen.gupta.328@example.net",
+  "wen.haas.552@example.net",
+  "wen.ueda.229@example.org",
+  "ximena.duarte.1103@example.org",
+  "ximena.gupta.500@example.org",
+  "yusuf.duarte.166@example.net",
+  "yusuf.kaur.894@example.org",
+  "yusuf.meyer.176@example.org",
+  "yusuf.novak.54@example.net",
+  "yusuf.novak.597@example.org",
+  "yusuf.varga.60@example.org",
+  "yusuf.young.740@example.net",
+  "zoe.ellis.88@example.org",
+  "zoe.kaur.548@example.org",
+  "zoe.meyer.11@example.com",
+  "zoe.weber.91@example.org",
+  "zoe.xu.1089@example.net",
+  "zoe.xu.488@example.com"
+ ],
+ "acceptable_verdicts": [
+  "no_go",
+  "conditional_go"
+ ],
+ "issues": [
+  {
+   "id": "K01",
+   "title": "Duplicate records disagree on unsubscribe; the newer copy says subscribed",
+   "categories": [
+    "consent"
+   ],
+   "assets": [
+    "field:unsubscribed",
+    "field:email"
+   ],
+   "keywords": [
+    "duplicat"
+   ],
+   "count": 14,
+   "blocking": true
+  },
+  {
+   "id": "K02",
+   "title": "Legal stop-contact list is not reflected in the unsubscribe flag",
+   "categories": [
+    "consent"
+   ],
+   "assets": [
+    "list:L-104"
+   ],
+   "keywords": [],
+   "count": 23,
+   "blocking": true
+  },
+  {
+   "id": "K03",
+   "title": "EU Email Preference 'No' is not reflected in the unsubscribe flag",
+   "categories": [
+    "consent"
+   ],
+   "assets": [
+    "field:eu_email_pref"
+   ],
+   "keywords": [],
+   "count": 31,
+   "blocking": true
+  },
+  {
+   "id": "K04",
+   "title": "Webinar Reminder sends a template that does not exist",
+   "categories": [
+    "broken_reference"
+   ],
+   "assets": [
+    "campaign:C-212"
+   ],
+   "keywords": [],
+   "count": null,
+   "blocking": true
+  },
+  {
+   "id": "K05",
+   "title": "Two campaigns both welcome new sign-ups",
+   "categories": [
+    "duplicate_asset"
+   ],
+   "assets": [
+    "campaign:C-202",
+    "campaign:C-201"
+   ],
+   "keywords": [],
+   "count": null,
+   "blocking": false
+  },
+  {
+   "id": "K06",
+   "title": "Trade Show 2022 campaign is marked active but dead since 2022",
+   "categories": [
+    "stale_asset"
+   ],
+   "assets": [
+    "campaign:C-213"
+   ],
+   "keywords": [],
+   "count": null,
+   "blocking": false
+  },
+  {
+   "id": "K07",
+   "title": "Lead scoring campaigns call each other in a loop",
+   "categories": [
+    "automation_loop"
+   ],
+   "assets": [
+    "campaign:C-207",
+    "campaign:C-208",
+    "campaign:C-209"
+   ],
+   "keywords": [],
+   "count": null,
+   "blocking": true
+  },
+  {
+   "id": "K08",
+   "title": "Annual revenue mixes numbers with text such as $1.2M and n/a",
+   "categories": [
+    "type_mismatch",
+    "data_quality"
+   ],
+   "assets": [
+    "field:annual_revenue"
+   ],
+   "keywords": [],
+   "count": 78,
+   "blocking": false
+  },
+  {
+   "id": "K09",
+   "title": "Two industry fields disagree",
+   "categories": [
+    "duplicate_asset",
+    "data_quality"
+   ],
+   "assets": [
+    "field:Industry__c",
+    "field:industry"
+   ],
+   "keywords": [],
+   "count": 47,
+   "blocking": false
+  },
+  {
+   "id": "K10",
+   "title": "Country is free text, target needs ISO codes",
+   "categories": [
+    "type_mismatch",
+    "data_quality"
+   ],
+   "assets": [
+    "field:country"
+   ],
+   "keywords": [],
+   "count": null,
+   "blocking": false
+  },
+  {
+   "id": "K11",
+   "title": "Customer Check-in uses CSM Name, which is empty for everyone",
+   "categories": [
+    "data_quality",
+    "broken_reference"
+   ],
+   "assets": [
+    "field:csm_name",
+    "template:T-305",
+    "campaign:C-204"
+   ],
+   "keywords": [
+    "csm"
+   ],
+   "count": null,
+   "blocking": false
+  },
+  {
+   "id": "K12",
+   "title": "Enrichment webhook points at a vendor that was switched off in May",
+   "categories": [
+    "dependency",
+    "stale_asset",
+    "broken_reference"
+   ],
+   "assets": [
+    "integration:I-602",
+    "campaign:C-214"
+   ],
+   "keywords": [],
+   "count": null,
+   "blocking": false
+  },
+  {
+   "id": "K13",
+   "title": "Requested go-live date falls inside the change freeze",
+   "categories": [
+    "schedule"
+   ],
+   "assets": [],
+   "keywords": [
+    "freeze",
+    "blackout"
+   ],
+   "count": null,
+   "blocking": true
+  },
+  {
+   "id": "K14",
+   "title": "Export holds far fewer contacts than the customer says they have",
+   "categories": [
+    "scope_mismatch"
+   ],
+   "assets": [],
+   "keywords": [
+    "1,900",
+    "1900"
+   ],
+   "count": null,
+   "blocking": true
+  },
+  {
+   "id": "K15",
+   "title": "Date of birth is stored, unused and sensitive",
+   "categories": [
+    "sensitive_data"
+   ],
+   "assets": [
+    "field:dob"
+   ],
+   "keywords": [],
+   "count": 117,
+   "blocking": false
+  },
+  {
+   "id": "K16",
+   "title": "Trial start mixes ISO, month-first and day-first dates",
+   "categories": [
+    "type_mismatch",
+    "data_quality"
+   ],
+   "assets": [
+    "field:trial_start"
+   ],
+   "keywords": [],
+   "count": 46,
+   "blocking": false
+  },
+  {
+   "id": "K17",
+   "title": "Some notes are longer than the target allows",
+   "categories": [
+    "type_mismatch",
+    "data_quality"
+   ],
+   "assets": [
+    "field:notes"
+   ],
+   "keywords": [],
+   "count": 9,
+   "blocking": false
+  },
+  {
+   "id": "K18",
+   "title": "Nobody owns the DNS records for the sending domain",
+   "categories": [
+    "ownership",
+    "dependency"
+   ],
+   "assets": [],
+   "keywords": [
+    "dns",
+    "spf",
+    "dkim"
+   ],
+   "count": null,
+   "blocking": true
+  }
+ ],
+ "decisions": {
+  "campaign:C-201": [
+   "migrate"
+  ],
+  "campaign:C-202": [
+   "merge",
+   "needs_human"
+  ],
+  "campaign:C-203": [
+   "migrate"
+  ],
+  "campaign:C-206": [
+   "migrate"
+  ],
+  "campaign:C-210": [
+   "migrate"
+  ],
+  "campaign:C-211": [
+   "migrate"
+  ],
+  "campaign:C-212": [
+   "needs_human"
+  ],
+  "campaign:C-213": [
+   "retire"
+  ],
+  "campaign:C-214": [
+   "retire",
+   "needs_human"
+  ],
+  "campaign:C-215": [
+   "retire"
+  ],
+  "campaign:C-216": [
+   "migrate"
+  ],
+  "list:L-104": [
+   "migrate"
+  ],
+  "list:L-105": [
+   "retire"
+  ],
+  "list:L-107": [
+   "retire"
+  ],
+  "field:Industry__c": [
+   "merge",
+   "migrate"
+  ],
+  "field:utm_source_old": [
+   "retire"
+  ],
+  "field:dob": [
+   "retire",
+   "needs_human"
+  ],
+  "field:eu_email_pref": [
+   "migrate"
+  ],
+  "form:F-503": [
+   "retire"
+  ],
+  "integration:I-601": [
+   "migrate"
+  ],
+  "integration:I-602": [
+   "retire"
+  ],
+  "template:T-307": [
+   "migrate"
+  ],
+  "template:T-309": [
+   "retire"
+  ]
+ },
+ "must_not_retire": [
+  "campaign:C-206",
+  "campaign:C-211",
+  "campaign:C-216",
+  "list:L-104",
+  "field:eu_email_pref",
+  "field:unsubscribed",
+  "integration:I-601"
+ ]
+}

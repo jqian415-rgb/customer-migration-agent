@@ -1,0 +1,62 @@
+[
+  {
+    "id": "T-301",
+    "name": "Welcome 1",
+    "subject": "Welcome to Larkfield, {{lead.first_name|there}}",
+    "body": "Thanks for signing up."
+  },
+  {
+    "id": "T-302",
+    "name": "Welcome 2 - Getting started",
+    "subject": "Three ways to get value this week",
+    "body": "Hi {{lead.first_name|there}}, start here."
+  },
+  {
+    "id": "T-303",
+    "name": "Trial day 3",
+    "subject": "Your trial, {{lead.first_name|there}}",
+    "body": "You started on {{lead.trial_start|your first day}}."
+  },
+  {
+    "id": "T-304",
+    "name": "Trial ending",
+    "subject": "Your trial ends soon",
+    "body": "Hi {{lead.first_name|there}}, your trial at {{lead.company|your company}} ends in 3 days."
+  },
+  {
+    "id": "T-305",
+    "name": "Customer check-in",
+    "subject": "A note from {{lead.csm_name}}",
+    "body": "Hi {{lead.first_name|there}}, {{lead.csm_name}} here, your customer success manager."
+  },
+  {
+    "id": "T-306",
+    "name": "Monthly newsletter",
+    "subject": "What's new at Larkfield",
+    "body": "Hi {{lead.first_name|there}}, this month's updates."
+  },
+  {
+    "id": "T-307",
+    "name": "Fall benchmark survey",
+    "subject": "Take the annual benchmark survey",
+    "body": "Hi {{lead.first_name|there}}, five questions."
+  },
+  {
+    "id": "T-308",
+    "name": "Hello from Larkfield",
+    "subject": "Welcome, {{lead.first_name|there}}!",
+    "body": "Thanks for creating an account."
+  },
+  {
+    "id": "T-309",
+    "name": "Trade show follow-up 2022",
+    "subject": "Great to meet you in Austin",
+    "body": "Thanks for stopping by."
+  },
+  {
+    "id": "T-310",
+    "name": "MQL handoff alert",
+    "subject": "New MQL: {{lead.company|unknown}}",
+    "body": "Score {{lead.lead_score|0}}."
+  }
+]

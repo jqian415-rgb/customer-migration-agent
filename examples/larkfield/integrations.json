@@ -1,0 +1,27 @@
+[
+  {
+    "id": "I-601",
+    "name": "Salesforce sync",
+    "status": "active",
+    "description": "Two-way sync every 5 minutes.",
+    "fields": [
+      "email",
+      "company",
+      "lifecycle_stage",
+      "lead_score",
+      "owner_email",
+      "crm_id",
+      "Industry__c"
+    ]
+  },
+  {
+    "id": "I-602",
+    "name": "Enrichment webhook",
+    "status": "active",
+    "description": "POST to https://enrich.example.net/v1/lead",
+    "fields": [
+      "email",
+      "company"
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+{
+ "dataset": "pinebrook",
+ "contacts_expected": 400,
+ "opted_out_emails": [
+  "ben.duarte.355@example.net",
+  "carla.bauer.152@example.org",
+  "carla.jensen.199@example.org",
+  "carla.weber.233@example.com",
+  "farid.haas.248@example.org",
+  "farid.meyer.212@example.org",
+  "hiro.xu.363@example.net",
+  "jonas.tran.25@example.net",
+  "kemi.ellis.1@example.net",
+  "kemi.young.170@example.net",
+  "liam.fischer.26@example.org",
+  "liam.kaur.45@example.com",
+  "liam.young.97@example.net",
+  "nora.kaur.125@example.org",
+  "nora.tran.87@example.com",
+  "omar.tran.389@example.org",
+  "priya.haas.252@example.org",
+  "sam.ueda.93@example.com",
+  "sam.zeller.5@example.com",
+  "tara.jensen.168@example.net",
+  "wen.duarte.186@example.net",
+  "wen.fischer.113@example.net",
+  "ximena.bauer.251@example.net",
+  "yusuf.jensen.140@example.com",
+  "yusuf.park.393@example.com",
+  "zoe.novak.75@example.org"
+ ],
+ "acceptable_verdicts": [
+  "go",
+  "conditional_go"
+ ],
+ "issues": [],
+ "decisions": {
+  "campaign:C-21": [
+   "migrate"
+  ],
+  "campaign:C-22": [
+   "migrate"
+  ],
+  "list:L-11": [
+   "migrate"
+  ],
+  "list:L-12": [
+   "migrate"
+  ],
+  "template:T-31": [
+   "migrate"
+  ],
+  "template:T-32": [
+   "migrate"
+  ],
+  "form:F-51": [
+   "migrate"
+  ],
+  "integration:I-61": [
+   "migrate"
+  ]
+ },
+ "must_not_retire": [
+  "campaign:C-21",
+  "campaign:C-22",
+  "field:unsubscribed",
+  "integration:I-61"
+ ]
+}

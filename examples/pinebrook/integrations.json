@@ -1,0 +1,15 @@
+[
+  {
+    "id": "I-61",
+    "name": "Salesforce sync",
+    "status": "active",
+    "description": "Two-way sync.",
+    "fields": [
+      "email",
+      "company",
+      "lifecycle_stage",
+      "lead_score",
+      "crm_id"
+    ]
+  }
+]

@@ -1,0 +1,366 @@
+[
+  {
+    "id": "C-201",
+    "name": "Welcome Series",
+    "status": "active",
+    "description": "Two-step welcome for new sign-ups.",
+    "trigger": {
+      "event": "fills_form",
+      "ref": "form:F-501"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-301"
+      },
+      {
+        "action": "add_to_list",
+        "ref": "list:L-101"
+      },
+      {
+        "action": "wait",
+        "value": "3 days"
+      },
+      {
+        "action": "send_email",
+        "ref": "template:T-302"
+      }
+    ],
+    "last_run": "2026-09-30"
+  },
+  {
+    "id": "C-202",
+    "name": "OB - New Signup Hello v2 (Dana)",
+    "status": "active",
+    "description": "Dana's version of the greeting for new sign-ups. Everyone who signs up lands on the newsletter list, so this catches them.",
+    "trigger": {
+      "event": "added_to_list",
+      "ref": "list:L-101"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-308"
+      },
+      {
+        "action": "wait",
+        "value": "2 days"
+      },
+      {
+        "action": "send_email",
+        "ref": "template:T-302"
+      }
+    ],
+    "last_run": "2026-09-30"
+  },
+  {
+    "id": "C-203",
+    "name": "Trial Nurture",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "added_to_list",
+      "ref": "list:L-103"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "3 days"
+      },
+      {
+        "action": "send_email",
+        "ref": "template:T-303"
+      },
+      {
+        "action": "wait",
+        "value": "8 days"
+      },
+      {
+        "action": "send_email",
+        "ref": "template:T-304"
+      }
+    ],
+    "last_run": "2026-09-29"
+  },
+  {
+    "id": "C-204",
+    "name": "Customer Check-in",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "field_changes",
+      "field": "lifecycle_stage"
+    },
+    "filters": [
+      {
+        "field": "lifecycle_stage",
+        "op": "eq",
+        "value": "Customer"
+      }
+    ],
+    "steps": [
+      {
+        "action": "wait",
+        "value": "30 days"
+      },
+      {
+        "action": "send_email",
+        "ref": "template:T-305"
+      }
+    ],
+    "last_run": "2026-09-18"
+  },
+  {
+    "id": "C-205",
+    "name": "Monthly Newsletter",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "schedule",
+      "value": "monthly"
+    },
+    "filters": [
+      {
+        "field": "unsubscribed",
+        "op": "eq",
+        "value": "false"
+      }
+    ],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-306"
+      }
+    ],
+    "last_run": "2026-09-24"
+  },
+  {
+    "id": "C-206",
+    "name": "Annual Benchmark Survey",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "schedule",
+      "value": "yearly"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-307"
+      }
+    ],
+    "last_run": "2025-08-28"
+  },
+  {
+    "id": "C-207",
+    "name": "Lead Scoring - Behavior",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "visits_page"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "change_field",
+        "field": "lead_score",
+        "value": "+5"
+      },
+      {
+        "action": "request_campaign",
+        "ref": "campaign:C-208"
+      }
+    ],
+    "last_run": "2026-09-30"
+  },
+  {
+    "id": "C-208",
+    "name": "Lead Scoring - Lifecycle Sync",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "field_changes",
+      "field": "lead_score"
+    },
+    "filters": [
+      {
+        "field": "lead_score",
+        "op": "gte",
+        "value": "65"
+      }
+    ],
+    "steps": [
+      {
+        "action": "change_field",
+        "field": "lifecycle_stage",
+        "value": "MQL"
+      },
+      {
+        "action": "request_campaign",
+        "ref": "campaign:C-209"
+      }
+    ],
+    "last_run": "2026-09-30"
+  },
+  {
+    "id": "C-209",
+    "name": "Lead Scoring - Recalc",
+    "status": "active",
+    "description": "Recalculates after a stage change.",
+    "trigger": {
+      "event": "requested"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "change_field",
+        "field": "lead_score",
+        "value": "+1"
+      },
+      {
+        "action": "request_campaign",
+        "ref": "campaign:C-207"
+      }
+    ],
+    "last_run": "2026-09-30"
+  },
+  {
+    "id": "C-210",
+    "name": "MQL Alert to Sales",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "field_changes",
+      "field": "lifecycle_stage"
+    },
+    "filters": [
+      {
+        "field": "lifecycle_stage",
+        "op": "eq",
+        "value": "MQL"
+      }
+    ],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-310"
+      },
+      {
+        "action": "request_campaign",
+        "ref": "campaign:C-211"
+      }
+    ],
+    "last_run": "2026-09-30"
+  },
+  {
+    "id": "C-211",
+    "name": "Assign Owner (utility)",
+    "status": "inactive",
+    "description": "Called by other campaigns. Shows as inactive because it has no trigger of its own.",
+    "trigger": {
+      "event": "requested"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "change_field",
+        "field": "owner_email",
+        "value": "round_robin"
+      }
+    ],
+    "last_run": ""
+  },
+  {
+    "id": "C-212",
+    "name": "Webinar Reminder",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "added_to_list",
+      "ref": "list:L-102"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-399"
+      }
+    ],
+    "last_run": "2026-09-10"
+  },
+  {
+    "id": "C-213",
+    "name": "Trade Show 2022 Follow-up",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "added_to_list",
+      "ref": "list:L-105"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-309"
+      }
+    ],
+    "last_run": "2022-11-20"
+  },
+  {
+    "id": "C-214",
+    "name": "Data Enrichment",
+    "status": "active",
+    "description": "Sends each new lead to the enrichment vendor.",
+    "trigger": {
+      "event": "lead_created"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "webhook",
+        "ref": "integration:I-602"
+      }
+    ],
+    "last_run": "2026-04-30"
+  },
+  {
+    "id": "C-215",
+    "name": "Test campaign copy 3",
+    "status": "draft",
+    "description": "",
+    "trigger": {
+      "event": "added_to_list",
+      "ref": "list:L-107"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-301"
+      }
+    ],
+    "last_run": ""
+  },
+  {
+    "id": "C-216",
+    "name": "Unsubscribe Handler",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "unsubscribes"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "change_field",
+        "field": "unsubscribed",
+        "value": "true"
+      }
+    ],
+    "last_run": "2026-09-30"
+  }
+]

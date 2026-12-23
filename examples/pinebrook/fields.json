@@ -1,0 +1,92 @@
+[
+  {
+    "id": "email",
+    "label": "Email Address",
+    "type": "email"
+  },
+  {
+    "id": "first_name",
+    "label": "First Name",
+    "type": "string"
+  },
+  {
+    "id": "last_name",
+    "label": "Last Name",
+    "type": "string"
+  },
+  {
+    "id": "company",
+    "label": "Company Name",
+    "type": "string"
+  },
+  {
+    "id": "job_title",
+    "label": "Job Title",
+    "type": "string"
+  },
+  {
+    "id": "country",
+    "label": "Country",
+    "type": "string"
+  },
+  {
+    "id": "industry",
+    "label": "Industry",
+    "type": "string"
+  },
+  {
+    "id": "annual_revenue",
+    "label": "Annual Revenue",
+    "type": "string"
+  },
+  {
+    "id": "lead_score",
+    "label": "Lead Score",
+    "type": "integer"
+  },
+  {
+    "id": "lifecycle_stage",
+    "label": "Lifecycle Stage",
+    "type": "string"
+  },
+  {
+    "id": "trial_start",
+    "label": "Trial Start Date",
+    "type": "string"
+  },
+  {
+    "id": "notes",
+    "label": "Notes",
+    "type": "text"
+  },
+  {
+    "id": "owner_email",
+    "label": "Lead Owner Email",
+    "type": "email"
+  },
+  {
+    "id": "crm_id",
+    "label": "SFDC Id",
+    "type": "string"
+  },
+  {
+    "id": "unsubscribed",
+    "label": "Unsubscribed",
+    "type": "boolean"
+  },
+  {
+    "id": "email_invalid",
+    "label": "Email Invalid",
+    "type": "boolean"
+  },
+  {
+    "id": "created_at",
+    "label": "Created At",
+    "type": "date"
+  },
+  {
+    "id": "updated_at",
+    "label": "Updated At",
+    "type": "date"
+  }
+]

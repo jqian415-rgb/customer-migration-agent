@@ -1,0 +1,14 @@
+[
+  {
+    "id": "T-31",
+    "name": "Welcome",
+    "subject": "Welcome, {{lead.first_name|there}}",
+    "body": "Thanks for signing up."
+  },
+  {
+    "id": "T-32",
+    "name": "Newsletter",
+    "subject": "This month at Pinebrook",
+    "body": "Hi {{lead.first_name|there}}."
+  }
+]

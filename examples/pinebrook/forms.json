@@ -1,0 +1,15 @@
+[
+  {
+    "id": "F-51",
+    "name": "Sign-up",
+    "fields": [
+      "email",
+      "first_name",
+      "last_name",
+      "company",
+      "country"
+    ],
+    "add_to_list": "list:L-11",
+    "submissions_90d": 95
+  }
+]

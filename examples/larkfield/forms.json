@@ -1,0 +1,38 @@
+[
+  {
+    "id": "F-501",
+    "name": "Website sign-up",
+    "fields": [
+      "email",
+      "first_name",
+      "last_name",
+      "company",
+      "country"
+    ],
+    "add_to_list": "list:L-101",
+    "submissions_90d": 412
+  },
+  {
+    "id": "F-502",
+    "name": "Start a trial",
+    "fields": [
+      "email",
+      "first_name",
+      "last_name",
+      "company",
+      "job_title"
+    ],
+    "add_to_list": "list:L-103",
+    "submissions_90d": 138
+  },
+  {
+    "id": "F-503",
+    "name": "Trade show 2022 badge form",
+    "fields": [
+      "email",
+      "first_name"
+    ],
+    "add_to_list": "list:L-105",
+    "submissions_90d": 0
+  }
+]

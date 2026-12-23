@@ -1,0 +1,48 @@
+[
+  {
+    "id": "C-21",
+    "name": "Welcome",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "fills_form",
+      "ref": "form:F-51"
+    },
+    "filters": [],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-31"
+      },
+      {
+        "action": "add_to_list",
+        "ref": "list:L-11"
+      }
+    ],
+    "last_run": "2026-09-29"
+  },
+  {
+    "id": "C-22",
+    "name": "Monthly Newsletter",
+    "status": "active",
+    "description": "",
+    "trigger": {
+      "event": "schedule",
+      "value": "monthly"
+    },
+    "filters": [
+      {
+        "field": "unsubscribed",
+        "op": "eq",
+        "value": "false"
+      }
+    ],
+    "steps": [
+      {
+        "action": "send_email",
+        "ref": "template:T-32"
+      }
+    ],
+    "last_run": "2026-09-25"
+  }
+]

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "customer-migration-agent"
+version = "0.1.0"
+description = "Agents that audit a legacy marketing platform, plan its migration, prove it in a sandbox and write the go/no-go memo, with human approval gates."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["anthropic>=2.18,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+migrate = "migration_agent.cli:main"
+
+[tool.setuptools]
+packages = ["migration_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

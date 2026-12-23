@@ -1,0 +1,38 @@
+[
+  {
+    "id": "L-101",
+    "name": "Newsletter Subscribers",
+    "last_used": "2026-09-24"
+  },
+  {
+    "id": "L-102",
+    "name": "Webinar 2026 Registrants",
+    "last_used": "2026-09-10"
+  },
+  {
+    "id": "L-103",
+    "name": "Trial Users",
+    "last_used": "2026-09-29"
+  },
+  {
+    "id": "L-104",
+    "name": "Legal hold - J. Moss",
+    "last_used": "2026-08-02",
+    "description": "People who wrote to our legal team asking us to stop contacting them. Exclude from every send."
+  },
+  {
+    "id": "L-105",
+    "name": "Trade Show 2022 Badge Scans",
+    "last_used": "2022-11-15"
+  },
+  {
+    "id": "L-106",
+    "name": "Customers",
+    "last_used": "2026-09-30"
+  },
+  {
+    "id": "L-107",
+    "name": "TEST - do not use",
+    "last_used": "2023-03-01"
+  }
+]

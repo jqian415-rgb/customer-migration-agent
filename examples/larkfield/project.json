@@ -1,0 +1,41 @@
+{
+  "customer": "Larkfield Analytics (fictional)",
+  "source_platform": "Marketo-style export",
+  "export_date": "2026-10-01",
+  "kickoff_date": "2026-10-05",
+  "target_go_live": "2026-11-25",
+  "blackout_windows": [
+    {
+      "start": "2026-11-20",
+      "end": "2026-12-01",
+      "reason": "Customer change freeze"
+    }
+  ],
+  "team": [
+    {
+      "name": "Dana Whitfield",
+      "role": "Marketing Ops Manager",
+      "side": "customer"
+    },
+    {
+      "name": "Raj Patel",
+      "role": "Salesforce Admin",
+      "side": "customer"
+    },
+    {
+      "name": "Lena Ortiz",
+      "role": "VP Marketing (executive sponsor)",
+      "side": "customer"
+    },
+    {
+      "name": "Morgan Lee",
+      "role": "Implementation lead",
+      "side": "vendor"
+    },
+    {
+      "name": "Sam Iyer",
+      "role": "Solutions engineer",
+      "side": "vendor"
+    }
+  ]
+}
